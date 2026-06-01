@@ -1,0 +1,84 @@
+<html>
+<head>
+<title>Salary Management System</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+}
+.container {
+    width: 420px;
+    margin: auto;
+    margin-top: 60px;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px gray;
+}
+h2, h3 {
+    text-align: center;
+    background-color:red;
+    color:white;
+}
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+.upper { text-transform: uppercase; }
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    color: white;
+    border: none;
+}
+.submit-btn { background: green; }
+.search-btn { background: blue; }
+.search-name-btn { background: purple; }
+.search-dept-btn { background: orange; }
+.divider { margin: 20px 0; border-top: 1px solid #ccc; }
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h2>Salary Management System</h2>
+
+<form action="payslip1.php" method="POST">
+<input type="text" name="emp_name" class="upper" placeholder="Employee Name" required>
+<input type="text" name="emp_id" class="upper" placeholder="Employee ID" required>
+<input type="text" name="department" class="upper" placeholder="Department" required>
+<input type="number" name="basic" placeholder="Basic Salary" required>
+<button class="submit-btn">Generate Payslip</button>
+</form>
+
+<div class="divider"></div>
+
+<h3>Search by ID</h3>
+<form action="search.php" method="POST">
+<input type="text" name="emp_id" class="upper" required>
+<button class="search-btn">Search</button>
+</form>
+
+<div class="divider"></div>
+
+<h3>Search by Name</h3>
+<form action="search_name.php" method="POST">
+<input type="text" name="emp_name" class="upper" required>
+<button class="search-name-btn">Search</button>
+</form>
+
+<div class="divider"></div>
+
+<h3>Search by Department</h3>
+<form action="search_department.php" method="POST">
+<input type="text" name="department" class="upper" required>
+<button class="search-dept-btn">Search</button>
+</form>
+
+</div>
+</body>
+</html>
